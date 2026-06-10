@@ -1,4 +1,3 @@
-Then keep it focused on networking. A profile is stronger when it reflects your real interests rather than listing everything.
 
 # Hi, I'm Saqib Hussain 👋
 
