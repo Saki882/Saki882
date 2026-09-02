@@ -60,11 +60,11 @@ Designed and implemented a **Small Office/Home Office (SOHO) network** using Cis
 
 Designed and configured an **enterprise network environment** using Cisco networking technologies and routing protocols.
 
-### Modern Hotel Network Design & Implementation
+### [Modern Hotel Network Design & Implementation](https://github.com/Saki882/Modern-Hotel-Network-Design-Implementation)
 
 Designed and implemented a **multi-floor hotel network** using Cisco Packet Tracer, including VLAN segmentation, 802.1Q trunking, Router-on-a-Stick, and Inter-VLAN Routing.
 
-### Albion University Enterprise Network Design
+### [Albion University Enterprise Network Design](https://github.com/Saki882/Albion-University-Enterprise-Network)
 
 Designed and implemented an **enterprise university network** connecting the Main Campus, Branch Campus, and external cloud/email network using VLANs, Router-on-a-Stick, DHCP, RIPv2, and serial WAN connectivity.
 
